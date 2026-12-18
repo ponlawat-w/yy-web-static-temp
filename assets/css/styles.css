@@ -1,0 +1,42 @@
+html {
+    font-family: sans-serif !important;
+}
+
+html.lang-th, html.lang-th * {
+    font-family: Helvetica, Leelawadee, Tahoma, sans-serif !important;
+}
+
+html.lang-en, html.lang-en * {
+    font-family: Helvetica, 'Segoe UI', sans-serif !important;
+}
+
+.text-white {
+    color: #ffffff !important;
+}
+
+.text-white-shadow {
+    color: #ffffff;
+    text-shadow: 0 0 8px #000000;
+}
+
+.border-grey {
+    border: 1px solid #ededed;
+}
+
+.uk-slideshow-items img {
+    cursor: pointer;
+}
+
+input, select, textarea {
+    font-size: 16px !important;
+}
+
+.attention-animation {
+    animation: type 1s steps(2, start) infinite;
+}
+
+@keyframes type {
+    to {
+        visibility: hidden;
+    }
+}

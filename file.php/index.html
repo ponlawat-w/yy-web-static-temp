@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>บริษัท ยานยนต์นครเชียงใหม่ จำกัด</title>
+<base href="../">
+<script>
+  const id = new URLSearchParams(location.search).get('id') ?? '';
+  location.replace(/^\d+$/.test(id) ? `assets/files/${id}.jpg` : './');
+</script>
+</head>
+<body></body>
+</html>
