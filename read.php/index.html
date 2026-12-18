@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Placeholder test</title>
+</head>
+<body>
+<h1>Placeholder test</h1>
+<div id="page">Loading</div>
+<script>
+  async function fetchPage() {
+    const id = new URLSearchParams(location.search).get('id') ?? '';
+    const isValidId = /^[a-z0-9]+$/.test(id);
+    const response = isValidId ? await fetch(`../pages/read/${id}.th.html`) : null;
+
+    document.getElementById('page').innerHTML = response?.ok
+        ? await response.text()
+        : '<p>Page not found</p>';
+  }
+
+  fetchPage();
+</script>
+</body>
+</html>
